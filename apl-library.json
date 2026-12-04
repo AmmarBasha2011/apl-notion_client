@@ -1,0 +1,20 @@
+{
+  "name": "notion_client",
+  "package": "notion-client",
+  "version": "1.0.0",
+  "title": "مكتبة notion_client — مكتبة notion_client للغة APL للغة APL",
+  "description": "مكتبة notion_client للغة APL. كلمات عربية للغة APL تلف حزمة notion_client.",
+  "entry": "notion_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "notion-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "notion_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-notion_client"
+}
